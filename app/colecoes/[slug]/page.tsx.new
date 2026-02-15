@@ -1,0 +1,13 @@
+// Exporta parâmetros estáticos para build
+export async function generateStaticParams() {
+  // Retorna slugs conhecidos das coleções
+  // Durante o build, isso vai gerar as páginas estáticas
+  return [
+    { slug: 'primavera-verao' },
+    { slug: 'outono-inverno' },
+    { slug: 'edicao-limitada' },
+    { slug: 'classicos-atemporais' },
+  ]
+}
+
+export { default } from './CollectionClient'
